@@ -149,6 +149,3 @@ The trained model accepts study hours as input and predicts the expected exam sc
 
 Thank you for visiting! 😊
 
-## 📌 Project Status
-
-In Progress 🚧
