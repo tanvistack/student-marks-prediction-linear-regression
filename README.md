@@ -133,13 +133,11 @@ python main.py
 
 The trained model accepts study hours as input and predicts the expected exam score.
 
-## 🚀 Future Improvements
+## 📄 Project Output
 
-- Use multiple independent variables.
-- Compare Simple and Multiple Linear Regression.
-- Experiment with different regression algorithms.
-- Improve feature selection.
-- Improve model performance through further experimentation.
+The complete output of this project, including the results and visualizations, is available in the PDF below.
+
+[📥 View Project Output (PDF)](output.pdf)
 
 ## 👩‍💻 Author
 
